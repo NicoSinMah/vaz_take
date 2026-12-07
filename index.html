@@ -60,20 +60,36 @@
           </a>
         </div>
         <nav class="nav-links" aria-label="Primary navigation">
-          <a href="#work">Work</a>
-          <a href="#skills">Interests</a>
-          <a href="#contact">Contact</a>
+          <a href="#work" data-i18n="navWork">Work</a>
+          <a href="#skills" data-i18n="navInterests">Interests</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
         </nav>
+        <div class="language-picker">
+          <label class="language-picker-label" id="languagePickerLabel" for="languageSelect" data-i18n="languageLabel">Language</label>
+          <select id="languageSelect" aria-labelledby="languagePickerLabel">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="ja">日本語</option>
+          </select>
+          <button class="language-toggle" id="languageToggle" type="button" aria-expanded="false" aria-controls="languageOptions" aria-label="Select language">
+            <span id="currentLanguageName">English</span>
+            <span class="language-chevron" aria-hidden="true">⌄</span>
+          </button>
+          <div class="language-options" id="languageOptions" hidden>
+            <button type="button" data-language="en">English</button>
+            <button type="button" data-language="es">Español</button>
+            <button type="button" data-language="ja">日本語</button>
+          </div>
+        </div>
       </div>
     </header>
     <main>
       <section class="hero" id="home">
         <div class="hero-copy">
-          <p class="eyebrow">Backend portfolio</p>
+          <p class="eyebrow" data-i18n="heroEyebrow">Backend portfolio</p>
           <h1>nick_vaz</h1>
           <p class="hero-text">
-            22 years old, Systems and Computing Engineer student.
-            Back-end developer looking for job.
+            <span data-i18n="heroText">23 years old, Systems and Computing Engineer student. Back-end developer looking for job.</span>
           </p>
           <div class="activity-panel" id="activityPanel" aria-label="Live status">
             <!-- activity cards (YouTube Music, Discord, ...) are injected by script.js -->
@@ -82,7 +98,7 @@
         <aside class="hero-music" aria-label="Favorite tracks">
           <div class="hero-music-head">
             <span class="pulse" aria-hidden="true"></span>
-            <span>Current Obsession</span>
+            <span data-i18n="currentObsession">Current Obsession</span>
           </div>
           <div class="track-list" id="trackList">
             <!-- tracks are injected by script.js from the favoriteTracks array -->
@@ -91,23 +107,21 @@
       </section>
       <section class="section" id="work">
         <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2>Projects to explain my knowledge</h2>
+          <p class="eyebrow" data-i18n="workEyebrow">Selected work</p>
+          <h2 data-i18n="workHeading">Projects to explain my knowledge</h2>
         </div>
         <div class="project-grid">
           <article class="project-card" style="--accent: var(--cyan);">
             <div class="project-topline">
               <span class="project-badge">
                 <span class="project-glyph" aria-hidden="true">🏦</span>
-                Java Microservices
+                <span data-i18n="projectTypeBanking">Java Microservices</span>
               </span>
               <span class="project-index">01</span>
             </div>
-            <h3><a class="project-title-link" href="https://github.com/NicoSinMah/banking" target="_blank" rel="noreferrer">Bank management system</a></h3>
+            <h3><a class="project-title-link" href="https://github.com/NicoSinMah/banking" target="_blank" rel="noreferrer" data-i18n="projectBankTitle">Bank management system</a></h3>
             <p>
-              Multi-repository banking backend with REST APIs, service
-              discovery, gateway routing, containerized services, and
-              Kubernetes deployment manifests.
+              <span data-i18n="projectBankDescription">Multi-repository banking backend with REST APIs, service discovery, gateway routing, containerized services, and Kubernetes deployment manifests.</span>
             </p>
             <div class="tag-row">
               <span>Java</span>
@@ -120,15 +134,13 @@
             <div class="project-topline">
               <span class="project-badge">
                 <span class="project-glyph" aria-hidden="true">🌐</span>
-                Web Portfolio
+                <span data-i18n="projectTypePortfolio">Web Portfolio</span>
               </span>
               <span class="project-index">02</span>
             </div>
-            <h3><a class="project-title-link" href="https://github.com/NicoSinMah/vaz_take" target="_blank" rel="noreferrer">This portfolio</a></h3>
+            <h3><a class="project-title-link" href="https://github.com/NicoSinMah/vaz_take" target="_blank" rel="noreferrer" data-i18n="projectPortfolioTitle">This portfolio</a></h3>
             <p>
-              Responsive personal site with live Discord and music activity
-              cards, an interactive profile section, and a Netlify-powered
-              contact form with spam protection.
+              <span data-i18n="projectPortfolioDescription">Responsive personal site with live Discord and music activity cards, an interactive profile section, and a Netlify-powered contact form with spam protection.</span>
             </p>
             <div class="tag-row">
               <span>HTML</span>
@@ -142,15 +154,13 @@
             <div class="project-topline">
               <span class="project-badge">
                 <span class="project-glyph" aria-hidden="true">🎮</span>
-                Real-time Integration
+                <span data-i18n="projectTypeIntegration">Real-time Integration</span>
               </span>
               <span class="project-index">03</span>
             </div>
-            <h3><a class="project-title-link" href="https://github.com/NicoSinMah/discord-presence-bot" target="_blank" rel="noreferrer">Discord presence bot</a></h3>
+            <h3><a class="project-title-link" href="https://github.com/NicoSinMah/discord-presence-bot" target="_blank" rel="noreferrer" data-i18n="projectDiscordTitle">Discord presence bot</a></h3>
             <p>
-              Node.js bot that listens to Discord presence events in real time
-              and syncs status and current activity to a Supabase table, with
-              game cover art lookup and cached results.
+              <span data-i18n="projectDiscordDescription">Node.js bot that listens to Discord presence events in real time and syncs status and current activity to a Supabase table, with game cover art lookup and cached results.</span>
             </p>
             <div class="tag-row">
               <span>Node.js</span>
@@ -163,53 +173,53 @@
       </section>
       <section class="section split-section" id="skills">
         <div class="section-heading">
-          <p class="eyebrow">Profile</p>
-          <h2>Personal table</h2>
+          <p class="eyebrow" data-i18n="profileEyebrow">Profile</p>
+          <h2 data-i18n="profileHeading">Personal table</h2>
         </div>
         <div class="info-panels" id="infoPanels">
           <button type="button" class="info-card" style="--accent: var(--cyan);" aria-expanded="false">
             <div class="info-card-head">
               <span class="info-icon" aria-hidden="true">🌐</span>
-              <h3>Languages</h3>
+              <h3 data-i18n="languagesTitle">Languages</h3>
               <span class="info-toggle" aria-hidden="true">+</span>
             </div>
-            <p class="info-teaser">Spanish, English, Japanese and Korean.</p>
+            <p class="info-teaser" data-i18n="languagesTeaser">Spanish, English, Japanese and Korean.</p>
             <div class="info-full">
-              <p>I really enjoy learning new languages and exploring new places.</p>
+              <p data-i18n="languagesDescription">I really enjoy learning new languages and exploring new places.</p>
               <div class="tag-row">
-                <span>Spanish · Native</span>
-                <span>English · Advanced</span>
-                <span>Japanese · N4</span>
-                <span>Korean · Beginner</span>
+                <span data-i18n="spanishNative">Spanish · Native</span>
+                <span data-i18n="englishAdvanced">English · Advanced</span>
+                <span data-i18n="japaneseLevel">Japanese · N4</span>
+                <span data-i18n="koreanBeginner">Korean · Beginner</span>
               </div>
             </div>
           </button>
           <button type="button" class="info-card" style="--accent: var(--purple);" aria-expanded="false">
             <div class="info-card-head">
               <span class="info-icon" aria-hidden="true">🧠</span>
-              <h3>Personal interests</h3>
+              <h3 data-i18n="interestsTitle">Personal interests</h3>
               <span class="info-toggle" aria-hidden="true">+</span>
             </div>
-            <p class="info-teaser">Psychology, behavior, human patterns.</p>
+            <p class="info-teaser" data-i18n="interestsTeaser">Psychology, behavior, human patterns.</p>
             <div class="info-full">
-              <p>Systems thinking, cognitive architecture, and the intersection of tech and human habits.</p>
+              <p data-i18n="interestsDescription">Systems thinking, cognitive architecture, and the intersection of tech and human habits.</p>
               <div class="tag-row">
-                <span>Systems Thinking</span>
-                <span>Cognitive Science</span>
-                <span>Behavioral Economics</span>
-                <span>Phylosophy</span>
+                <span data-i18n="systemsThinking">Systems Thinking</span>
+                <span data-i18n="cognitiveScience">Cognitive Science</span>
+                <span data-i18n="behavioralEconomics">Behavioral Economics</span>
+                <span data-i18n="philosophy">Philosophy</span>
               </div>
             </div>
           </button>
           <button type="button" class="info-card" style="--accent: var(--pink);" aria-expanded="false">
             <div class="info-card-head">
               <span class="info-icon" aria-hidden="true">💻</span>
-              <h3>Programming</h3>
+              <h3 data-i18n="programmingTitle">Programming</h3>
               <span class="info-toggle" aria-hidden="true">+</span>
             </div>
-            <p class="info-teaser">Backend, microservices, distributed systems.</p>
+            <p class="info-teaser" data-i18n="programmingTeaser">Backend, microservices, distributed systems.</p>
             <div class="info-full">
-              <p>Backend systems, microservices, testing, distributed architectures, automation, and scalable infrastructure.</p>
+              <p data-i18n="programmingDescription">Backend systems, microservices, testing, distributed architectures, automation, and scalable infrastructure.</p>
               <div class="tag-row">
                 <span>Java</span>
                 <span>Spring</span>
@@ -223,13 +233,13 @@
           </button>
         </div>
         <div class="info-dots" id="infoDots" aria-hidden="true"></div>
-        <p class="info-hint info-hint-desktop">Click a card to expand it, click again to go back.</p>
-        <p class="info-hint info-hint-mobile">Swipe to browse, tap a card to expand it.</p>
+        <p class="info-hint info-hint-desktop" data-i18n="infoHintDesktop">Click a card to expand it, click again to go back.</p>
+        <p class="info-hint info-hint-mobile" data-i18n="infoHintMobile">Swipe to browse, tap a card to expand it.</p>
       </section>
       <section class="contact-band" id="contact">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Connect with nick_vaz</h2>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactHeading">Connect with nick_vaz</h2>
         </div>
         <form
           class="contact-form"
@@ -243,38 +253,38 @@
           <input type="hidden" name="form-name" value="contact" />
           <p class="visually-hidden">
             <label>
-              Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off" />
+            <span data-i18n="honeypotLabel">Don't fill this out if you're human:</span> <input name="bot-field" tabindex="-1" autocomplete="off" />
             </label>
           </p>
           <label class="field-typewriter">
-            Name
+            <span data-i18n="formName">Name</span>
             <span class="field-typewriter-layer">
               <input type="text" name="name" id="nameField" autocomplete="name" required />
               <span class="typewriter-ghost" id="nameGhost" aria-hidden="true"></span>
             </span>
           </label>
           <label>
-            Email
+            <span data-i18n="formEmail">Email</span>
             <input type="email" name="email" autocomplete="email" required />
           </label>
           <label>
-            Subject
-            <input type="text" name="subject" value="Portfolio contact" required />
+            <span data-i18n="formSubject">Subject</span>
+            <input type="text" name="subject" value="Portfolio contact" data-i18n-value="subjectValue" required />
           </label>
           <label>
-            Message
+            <span data-i18n="formMessage">Message</span>
             <textarea name="message" rows="5" required></textarea>
           </label>
           <div class="contact-recaptcha" data-netlify-recaptcha="true"></div>
-          <button class="button primary" type="submit">Send message</button>
+          <button class="button primary" type="submit" data-i18n="sendMessage">Send message</button>
           <p class="contact-status" id="contactStatus" aria-live="polite"></p>
         </form>
       </section>
     </main>
     <footer class="site-footer">
       <span>
-        Copyright 2026 nick_vaz. All rights reserved. ·
-        <a href="https://github.com/NicoSinMah/vaz_take/blob/main/LICENSE" target="_blank" rel="noreferrer">License</a>
+        <span data-i18n="copyright">Copyright 2026 nick_vaz. All rights reserved. ·</span>
+        <a href="https://github.com/NicoSinMah/vaz_take/blob/main/LICENSE" target="_blank" rel="noreferrer" data-i18n="license">License</a>
       </span>
       <span>Miau</span>
     </footer>
